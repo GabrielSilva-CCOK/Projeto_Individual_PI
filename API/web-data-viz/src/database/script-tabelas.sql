@@ -5,8 +5,8 @@
 /*
 comandos para mysql server
 */
-CREATE USER 'API'@'localhost' IDENTIFIED BY 'ApiInsert100#';
-GRANT INSERT, SELECT, UPDATE, DELETE ON azeroth.* TO 'API'@'localhost';
+CREATE USER 'API'@'%' IDENTIFIED BY 'ApiInsert100#';
+GRANT INSERT, SELECT, UPDATE, DELETE ON azeroth.* TO 'API'@'%';
 FLUSH PRIVILEGES;
 CREATE DATABASE azeroth;
 USE azeroth;
